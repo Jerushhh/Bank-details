@@ -1,4 +1,4 @@
-package training;1
+package training;
 import java.util.*;
 
 abstract class Account{
